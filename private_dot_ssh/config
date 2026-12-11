@@ -26,7 +26,7 @@ Host gpel*
     Hostname %h.cs.nor.ou.edu
     User isbe0008
     IdentitiesOnly yes
-    IdentityFile ~/.ssh/id_school_remotes
+    IdentityFile ~/.ssh/id_school_remotes.pub
 
 Host dos
   Hostname dos7.cs.ourcloud.ou.edu
