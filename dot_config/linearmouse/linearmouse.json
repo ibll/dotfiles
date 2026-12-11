@@ -1,5 +1,5 @@
 {
-  "$schema" : "https:\/\/schema.linearmouse.app\/0.11.4",
+  "$schema" : "https:\/\/schema.linearmouse.app\/0.13.0",
   "schemes" : [
     {
       "buttons" : {
@@ -80,30 +80,26 @@
             "toggle",
             "hold"
           ],
-          "speed" : 1,
           "trigger" : {
             "button" : 2
           }
         },
-        "gesture" : {
-          "actions" : {
-            "down" : "showDesktop",
-            "left" : "missionControl.spaceLeft",
-            "right" : "missionControl.spaceRight",
-            "up" : "missionControl"
-          },
-          "enabled" : true,
-          "threshold" : 20,
-          "trigger" : {
-            "button" : 5,
-            "command" : false,
-            "control" : false,
-            "option" : false,
-            "shift" : false
-          }
-        },
         "mappings" : [
-
+          {
+            "outcomes" : {
+              "swipe" : {
+                "down" : "showDesktop",
+                "left" : "missionControl.spaceLeft",
+                "right" : "missionControl.spaceRight",
+                "up" : "missionControl"
+              }
+            },
+            "trigger" : {
+              "input" : {
+                "button" : 5
+              }
+            }
+          }
         ],
         "universalBackForward" : false
       },
@@ -154,7 +150,6 @@
         "autoScroll" : {
           "enabled" : false,
           "mode" : "toggle",
-          "speed" : 1,
           "trigger" : {
             "button" : 2,
             "command" : false,
@@ -163,25 +158,22 @@
             "shift" : false
           }
         },
-        "gesture" : {
-          "actions" : {
-            "down" : "showDesktop",
-            "left" : "missionControl.spaceLeft",
-            "right" : "missionControl.spaceRight",
-            "up" : "missionControl"
-          },
-          "enabled" : true,
-          "threshold" : 50,
-          "trigger" : {
-            "button" : 5,
-            "command" : false,
-            "control" : false,
-            "option" : false,
-            "shift" : false
-          }
-        },
         "mappings" : [
-
+          {
+            "outcomes" : {
+              "swipe" : {
+                "down" : "showDesktop",
+                "left" : "missionControl.spaceLeft",
+                "right" : "missionControl.spaceRight",
+                "up" : "missionControl"
+              }
+            },
+            "trigger" : {
+              "input" : {
+                "button" : 5
+              }
+            }
+          }
         ]
       },
       "if" : {
