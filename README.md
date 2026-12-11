@@ -31,7 +31,7 @@ git push
 
 ## TouchID Sudo
 
-I have the following at the top of my `/private/etc/pam.d/sudo` file.
+I have the following at the top of my `/etc/pam.d/sudo_local` file.
 
 ```plaintext
 auth       sufficient     pam_tid.so
