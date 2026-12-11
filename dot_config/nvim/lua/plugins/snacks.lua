@@ -7,13 +7,6 @@ return {
       },
       win = {
         width = 0,
-        on_win = function()
-          vim.api.nvim_set_hl(0, "SnacksHiddenCursor", { blend = 100, nocombine = true })
-          vim.opt.guicursor:append("a:SnacksHiddenCursor")
-        end,
-        on_close = function()
-          vim.opt.guicursor:remove("a:SnacksHiddenCursor")
-        end,
         wo = {
           colorcolumn = "",
           cursorcolumn = false,
