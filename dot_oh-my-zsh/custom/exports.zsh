@@ -11,4 +11,4 @@ export PATH=/Users/isbell/bin:$PATH
 export PATH="$PATH:/Users/isbell/.local/bin"
 
 # Bitwarden SSH
-export SSH_AUTH_SOCK=/Users/isbell/Library/Containers/com.bitwarden.desktop/Data/.bitwarden-ssh-agent.sock
+export SSH_AUTH_SOCK="$HOME/.bitwarden-ssh-agent.sock"
